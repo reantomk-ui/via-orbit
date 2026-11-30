@@ -1,0 +1,42 @@
+# Orbit filter lists for Via AdBlock subscription
+# Source: https://github.com/egeeuzun/orbit (FilterLists.kt)
+# Import these URLs in Via: Settings > AdBlock > Subscriptions > Add
+# Default-on lists are marked [default]; others are optional.
+
+# --- Global core (default on) ---
+https://ublockorigin.github.io/uAssets/filters/filters.txt
+https://ublockorigin.github.io/uAssets/filters/badware.txt
+https://ublockorigin.github.io/uAssets/filters/privacy.txt
+https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt
+https://ublockorigin.github.io/uAssets/filters/unbreak.txt
+https://easylist.to/easylist/easylist.txt
+https://easylist.to/easylist/easyprivacy.txt
+https://pgl.yoyo.org/adservers/serverlist.php?hostformat=adblockplus&mimetype=plaintext
+
+# --- AdGuard (default: mobile + turkish + russian on) ---
+https://filters.adtidy.org/extension/ublock/filters/2.txt
+https://filters.adtidy.org/extension/ublock/filters/3.txt
+https://filters.adtidy.org/extension/ublock/filters/11.txt
+https://filters.adtidy.org/extension/ublock/filters/14.txt
+https://filters.adtidy.org/extension/ublock/filters/4.txt
+https://filters.adtidy.org/extension/ublock/filters/13.txt
+https://filters.adtidy.org/extension/ublock/filters/1.txt
+https://filters.adtidy.org/extension/ublock/filters/6.txt
+https://filters.adtidy.org/extension/ublock/filters/16.txt
+https://filters.adtidy.org/extension/ublock/filters/9.txt
+https://filters.adtidy.org/extension/ublock/filters/7.txt
+https://filters.adtidy.org/extension/ublock/filters/8.txt
+
+# --- EasyList language (default: ruadlist on) ---
+https://secure.fanboy.co.nz/fanboy-cookiemonster.txt
+https://ublockorigin.github.io/uAssets/filters/annoyances.txt
+https://secure.fanboy.co.nz/fanboy-annoyance.txt
+https://easylist-downloads.adblockplus.org/easylistitaly.txt
+https://easylist-downloads.adblockplus.org/easylistchina.txt
+https://easylist-downloads.adblockplus.org/easylistpolish.txt
+https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt
+https://raw.githubusercontent.com/yous/YousList/master/youslist.txt
+https://easylist-downloads.adblockplus.org/advblock.txt
+
+# --- uBlock scriptlets (required for ##+js rules) ---
+https://ublockorigin.github.io/uAssets/resources/scriptlets.js
