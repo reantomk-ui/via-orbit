@@ -1,0 +1,28 @@
+name: assemble
+
+on:
+  push:
+    paths:
+      - ".payload/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble userscript from payload parts
+        run: |
+          cat .payload/part*.b64 | tr -d '\n' | base64 -d | gunzip > orbit-for-via.user.js
+          wc -c orbit-for-via.user.js
+          head -c 200 orbit-for-via.user.js
+      - name: Commit assembled script
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add orbit-for-via.user.js
+          git commit -m "Assemble orbit-for-via.user.js from .payload parts" || echo "nothing to commit"
+          git push
